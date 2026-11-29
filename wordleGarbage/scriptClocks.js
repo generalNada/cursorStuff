@@ -96,7 +96,7 @@ function updateClock() {
 
     const time = now.toLocaleTimeString("en-US", {
         timeZone: "America/New_York",
-        hour12: false,
+        hour12: true,
         hour: "2-digit",
         minute: "2-digit",
         second: "2-digit"
