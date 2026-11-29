@@ -106,8 +106,8 @@ function updateClock() {
         Math.floor(now.getMilliseconds() / 10)
     ).padStart(2, "0");
 
-    document.getElementById("clock").textContent =
-        `${time}.${decimals}`;
+document.getElementById("clock").textContent =
+  `Your Current Time, JackFace: ${time}.${decimals}`;
 
     requestAnimationFrame(updateClock);
 }
