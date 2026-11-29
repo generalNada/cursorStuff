@@ -7,6 +7,29 @@ function formatTime(date) {
   return `${hours}:${minutes}:${seconds}`;
 }
 
+function updateClock() {
+    const now = new Date();
+
+    const time = now.toLocaleTimeString("en-US", {
+        timeZone: "America/New_York",
+        hour12: false,
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit"
+    });
+
+    const decimals = String(
+        Math.floor(now.getMilliseconds() / 10)
+    ).padStart(2, "0");
+
+    document.getElementById("clock").textContent =
+        `${time}.${decimals}`;
+
+    requestAnimationFrame(updateClock);
+}
+
+updateClock();
+
 // Function to calculate time remaining until midnight in the Eastern Time Zone
 function getTimeUntilMidnightEastern() {
   const now = new Date();
