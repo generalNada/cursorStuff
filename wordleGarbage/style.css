@@ -180,7 +180,7 @@ select {
 input:focus,
 select:focus {
   border-color: var(--primary-color);
-  box-shadow: 0 0 8px rgba(106, 170, 100, 0.5);
+  box-shadow: 0 0 8px rgba(106, 171, 100, 0.5);
   transform: scale(1.02);
   animation: inputFocusPulse 1s infinite;
 }
