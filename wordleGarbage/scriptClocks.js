@@ -44,7 +44,7 @@ function updateFooter() {
   document.getElementById(
     "currentTime"
   ).textContent = `Current Eastern Time: ${formatTime(easternNow)}
-  YOU ARE SLATED FOR HELL, PIGS!`;
+  YOU ARE SLATED FOR HELL, PIGS!!!`;
 
   // Update countdown to midnight
   document.getElementById(
