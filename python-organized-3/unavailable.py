@@ -180,7 +180,7 @@ my_list = {
     'PANIC', 'PAPAL',
     'PAPER', 'PARCH', 'PARER', 'PARKA', 'PARRY', 'PARTY', 'PASTA', 'PATCH', 'PATIO', 'PATSY', 
     'PATTY', 'PAUSE',
-    'PEACE', 'PEACH', 'PEARL', 'PECAN', 'PEDAL', 'PEEVE', 'PEONY', 'PENAL', 'PENNE', 'PENNY', 
+    'PEACE', 'PEACH', 'PEARL', 'PECAN', 'PEDAL', 'PEEVE', 'PENAL', 'PENNE', 'PENNY', 'PEONY', 
     'PERCH', 'PERIL', 'PERKY', 'PESKY',
     'PETAL', 'PETTY', 'PHASE', 'PHONE', 'PHONY', 'PHOTO', 'PIANO', 'PICKY', 'PIECE', 'PIETY',
     'PINKY', 'PILOT', 'PINCH', 'PINEY', 'PINTO', 'PIOUS', 'PIPER', 'PIQUE', 'PITCH', 'PITHY',
@@ -211,7 +211,7 @@ my_list = {
     'ROUGH',
     'ROUND', 'ROUSE', 'ROUTE', 'ROVER', 'ROWDY', 'ROWER', 'ROYAL', 'RUDDY', 'RUDER', 'RUGBY',
     'RULER', 'RUMBA', 'RUNNY', 'RUPEE', 'RURAL', 'RUSTY', 'SAINT', 'SALAD', 'SALLY', 'SALSA', 
-    'SALTY', 'SANDY', 'SANDY', 'SASSY', 'SATIN',
+    'SALTY', 'SANDY', 'SANDY', 'SASSY', 'SATIN', 'SAUCE',
     'SAUCY', 'SAUNA', 'SAUTE', 'SAVOR', 'SAVVY', 'SCALD', 'SCALE', 'SCANT', 'SCARE', 'SCARF',
     'SCENE', 'SCENT', 'SCOFF', 'SCOLD', 'SCONE', 'SCOOP', 'SCOOT', 'SCOPE', 'SCORE', 'SCORN', 
     'SCOUR', 'SCOUT',
@@ -301,7 +301,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'WORTH'
+word_to_find = 'SAUCE'
 
 
 if word_to_find in my_list:
