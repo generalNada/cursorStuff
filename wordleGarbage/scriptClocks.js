@@ -49,7 +49,7 @@ function updateFooter() {
   // Update countdown to midnight
   document.getElementById(
     "countdownToMidnight"
-  ).textContent = `Countdown to Midnight: 🧌 ${getTimeUntilMidnightEastern()} Clocks: Thou Clockest Can't Tick Fast Enough! With no due respect, you make me want to die, GOP.`;
+  ).textContent = `Countdown to Midnight: 🧌 ${getTimeUntilMidnightEastern()} Clocks: Thou Clockest Can't Ticketh Fast Enough! With no due respect, you make me want to die, GOP.`;
 }
 
 // Start the clock
