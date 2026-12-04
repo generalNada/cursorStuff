@@ -59,7 +59,8 @@ my_list = {
     'CLUNG', 'CLUNK', 'COACH', 'COAST', 'COCOA', 'COLIC', 'COLON', 'COMET', 'COMET', 'COMFY', 
     'COMMA', 'CONCH',
     'CONDO', 'CONIC', 'COPSE', 'CORAL', 'CORER', 'CORNY', 'COUCH', 'COULD', 'COUNT', 'COURT', 
-    'COVEN', 'COVER',
+    'COVEN', 
+    'COVER',
     'COVET', 'COWER', 'COYLY', 'CRAFT', 'CRAMP', 'CRANE', 'CRANK', 'CRASH', 'CRASS', 'CRATE', 
     'CRAVE',
     'CRAWL', 'CRAZE', 'CRAZY', 'CREAK', 'CREAM', 'CREDO', 'CREED', 'CREPE', 'CREPT', 'CREST', 
@@ -197,7 +198,8 @@ my_list = {
     'QUAIL', 'QUAKE', 'QUALM', 'QUACK', 'QUARK', 'QUART',
     'QUASH', 'QUEEN', 'QUEER', 'QUELL', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUIET', 'QUILL', 
     'QUILT', 'QUIRK',
-    'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADIO', 'RAINY', 'RAISE', 'RAMEN', 'RANCH',
+    'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADAR', 'RADIO', 'RAINY', 'RAISE', 'RAMEN', 
+    'RANCH',
     'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'READY', 'REALM', 
     'REBEL',
     'REBUS', 'REBUT', 'RECAP', 'RECUR', 'REFER', 'REGAL', 'REHAB', 'RELAX', 'RELAY', 'RELIC', 
@@ -300,7 +302,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'DORKY'
+word_to_find = 'RADAR'
 
 
 if word_to_find in my_list:
