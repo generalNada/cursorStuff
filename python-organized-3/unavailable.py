@@ -2,8 +2,8 @@ my_list = {
     'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABOUT', 'ABOVE', 'ABYSS',
     'ACORN', 'ACRID', 'ACTOR', 'ACUTE', 'ACUTE', 'ADAGE', 'ADAPT', 'ADEPT', 'ADMIN', 'ADMIT', 
     'ADOBE',
-    'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFOOT', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 
-    'AGENT', 'AGILE',
+    'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFIRE', 'AFOOT', 'AFTER', 'AGAIN', 'AGAPE', 
+    'AGATE', 'AGAVE', 'AGENT', 'AGILE',
     'AGING', 'AGLOW', 'AGONY', 'AGREE', 'AGREE', 'AHEAD', 'AISLE', 'ALARM', 'ALBUM', 'ALERT', 
     'ALIBI', 'ALIEN', 'ALIGN',
     'ALIKE', 'ALIVE', 'ALLEY', 'ALLOT', 'ALLOW', 'ALLOY', 'ALOFT', 'ALOHA', 'ALONE', 'ALONG', 
@@ -204,7 +204,7 @@ my_list = {
     'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'READY', 'REALM', 
     'REBEL',
     'REBUS', 'REBUT', 'RECAP', 'RECUR', 'REFER', 'REGAL', 'REHAB', 'RELAX', 'RELAY', 'RELIC', 
-    'REMIT', 'REMIX',
+    'REMAP', 'REMIT', 'REMIX',
     'RENEW', 'REPAY', 'REPEL', 'REPLY', 'RERUN', 'RESET', 'RESIN', 'RETCH', 'RETRO', 'RETRY', 
     'REVEL', 'REVUE',
     'RHINO', 'RHYME', 'RIDER', 'RIDGE', 'RIGHT', 'RIGID', 'RIPER', 'RINSE', 'RISEN', 'RISER', 
@@ -285,8 +285,8 @@ my_list = {
     'VALET',
     'VALID', 'VALUE', 'VALVE', 'VAPID', 'VAULT', 'VEGAN', 'VENOM', 'VENUE', 'VERGE', 'VERVE', 
     'VIDEO',
-    'VIGOR', 'VILLA', 'VINYL', 'VIOLA', 'VIPER', 'VIRAL', 'VISIT', 'VISOR', 'VITAL', 'VIVID', 
-    'VIXEN', 'VOCAL', 'VODKA',
+    'VIGOR', 'VILLA', 'VINYL', 'VIOLA', 'VIPER', 'VIRAL', 'VISIT', 'VISOR', 'VISTA', 'VITAL', 
+    'VIVID', 'VIXEN', 'VOCAL', 'VODKA',
     'VOGUE', 'VOILA', 'VOICE', 'VOTER', 'VOUCH', 'VOWEL', 'VYING', 'WACKY', 'WAFER', 'WAGER', 
     'WAGON', 'WAIST', 'WAKEN',
     'WALTZ', 'WASTE', 'WATCH', 'WATER', 'WAVER', 'WAXEN', 'WEARY', 'WEAVE', 'WEDGE', 'WEEDY', 
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'ZILCH'
+word_to_find = 'AFIRE'
 
 
 if word_to_find in my_list:
