@@ -1,5 +1,5 @@
 unused_list = [
-    "ABLED", "ABODE", "ABORT", "ABUSE", "AFIRE", "AFOUL", "AIDER", "ALGAE",
+    "ABLED", "ABODE", "ABORT", "ABUSE", "AFOUL", "AIDER", "ALGAE",
     "ALLAY", "ANIME",
     "ANNUL", "APING", "APNEA", "ARENA", "ARMOR", "ARRAY", "ARSON", "ASTIR", "AUGUR",
     "AUNTY", "AXIAL", "AXION", "BAGGY", "BASAL", "BEECH",
@@ -61,13 +61,13 @@ unused_list = [
     "TORUS", "TRAMP", "TREAD", "TRIED", "TRUER", "TRUMP", "TUBAL",
     "TULLE", "TUMOR", "TWIXT", "TYING", "UNSET", "UNWED",
     "URINE", "UTILE", "VALOR", "VAPOR", "VAUNT", "VERSE", "VERSO", "VICAR", "VIGIL",
-    "VIRUS", "VISTA", "VOMIT", "WAIVE", "WARTY",
+    "VIRUS", "VOMIT", "WAIVE", "WARTY",
     "WELCH", "WELSH", "WIDOW", "WIGHT", "WILLY", 
     "WINCH", "WOODY", "WOOLY", "WRACK",
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'ZILCH'
+word = 'AFIRE'
 
 
 if word in unused_list:
