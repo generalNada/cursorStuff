@@ -58,7 +58,7 @@ unused_list = [
     "SWASH", "SWEAR", "SWEPT", "SWIFT", "SWORE", "SYNOD", "TAINT", "TAKER", "TAMER",
     "TANGO", "TAROT", "TATTY", "TEARY", "TENET", "TEPEE", "TERRA", 
     "THONG", "TIGHT", "TIMID", "TONAL", "TONER", "TONGA",
-    "TORUS", "TRAMP", "TREAD", "TRIED", "TRUER", "TRUMP", "TUBAL",
+    "TORUS", "TRAMP", "TRIED", "TRUER", "TRUMP", "TUBAL",
     "TULLE", "TUMOR", "TWIXT", "TYING", "UNSET", "UNWED",
     "URINE", "UTILE", "VALOR", "VAPOR", "VAUNT", "VERSE", "VERSO", "VICAR", "VIGIL",
     "VIRUS", "VOMIT", "WAIVE", "WARTY",
@@ -67,12 +67,10 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'VROOM'
+word = 'TREAD'
 
 
 if word in unused_list:
  print(f"{word} is in this list -  {word} is available! Guess {word}. Give {word} a try, Man-Child!")
 else:
    print(f"{word} is not in this list, Jerk!! {word} has most likely already been used by Wordle.")
-
-
