@@ -54,7 +54,7 @@ unused_list = [
     "SNIFF", "SNUCK", "SNUFF", "SOAPY", 
     "SOOTH", "SOOTY", "SPANK", "SPAWN", "SPERM", "SPIED", "SPIKY", "SPILT", "SPOOK", "SPREE",
     "SPUNK", "SPURN", "SQUIB", "STALK", "STALL", "STAVE", "STEAK", "STEAL", "STEER", 
-    "STOOD", "STOOP", "STUCK", "STUNK", "SUING", "SWARM",
+    "STOOD", "STOOP", "STUNK", "SUING", "SWARM",
     "SWASH", "SWEAR", "SWEPT", "SWIFT", "SWORE", "SYNOD", "TAINT", "TAKER", "TAMER",
     "TANGO", "TAROT", "TATTY", "TEARY", "TENET", "TEPEE", "TERRA", 
     "THONG", "TIGHT", "TIMID", "TONAL", "TONER", "TONGA",
@@ -67,10 +67,12 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'TREAD'
+word = 'STUCK'
 
 
 if word in unused_list:
  print(f"{word} is in this list -  {word} is available! Guess {word}. Give {word} a try, Man-Child!")
 else:
    print(f"{word} is not in this list, Jerk!! {word} has most likely already been used by Wordle.")
+
+
